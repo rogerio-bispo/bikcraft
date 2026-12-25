@@ -1,0 +1,51 @@
+.introducao-bg {
+  background-color: #141414;
+}
+.introducao {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  max-width: 1280px;
+  margin: 0px auto;
+}
+.introducao-conteudo {
+  /* gap:0px 40px; */
+  grid-column: 1/6;
+  align-content: end;
+  margin-bottom: 160px;
+  h1 {
+    color: #fcfcfc;
+    margin-bottom: 40px;
+    font-size: 60px;
+    line-height: 72px;
+    font-weight: 600;
+    strong {
+      color: #ffbb00;
+    }
+  }
+  p {
+    margin-bottom: 32px;
+    color: #949494;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+  }
+  a {
+    display: inline-flex;
+    padding: 12px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+    border-radius: 4px;
+    color: #552607;
+    background: linear-gradient(92deg, #ffbb00, #d68b00);
+  }
+  a:hover {
+    background: #ffbb00;
+  }
+}
+.introducao-img {
+  grid-column: 7/13;
+}
