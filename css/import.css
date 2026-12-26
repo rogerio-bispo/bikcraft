@@ -1,0 +1,8 @@
+/* global */
+@import "../css/global/global.css";
+@import "../css/global/styleguide.css";
+@import "../css/global/componentes.css";
+@import "../css/global/header.css";
+
+/* home */
+@import "../css/home/hero.css";

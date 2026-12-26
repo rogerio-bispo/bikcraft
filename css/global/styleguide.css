@@ -1,0 +1,174 @@
+:root {
+  /* paleta cinza */
+  --c01: rgba(252, 252, 252, 1);
+  --c02: rgba(242, 242, 242, 1);
+  --c03: rgba(232, 232, 232, 1);
+  --c04: rgba(221, 221, 221, 1);
+  --c05: rgba(163, 163, 163, 1);
+  --c06: rgba(148, 148, 148, 1);
+  --c07: rgba(133, 133, 133, 1);
+  --c08: rgba(117, 117, 117, 1);
+  --c09: rgba(82, 82, 82, 1);
+  --c10: rgba(61, 61, 61, 1);
+  --c11: rgba(41, 41, 41, 1);
+  --c12: rgba(20, 20, 20, 1);
+
+  /* paleta primaria */
+  --p00: rgba(255, 187, 0, 1);
+  --p01: rgba(250, 246, 214, 1);
+  --p02: rgba(248, 235, 170, 1);
+  --p03: rgba(248, 222, 119, 1);
+  --p04: rgba(250, 207, 66, 1);
+  --p05: rgba(214, 139, 0, 1);
+  --p06: rgba(169, 98, 4, 1);
+  --p07: rgba(126, 64, 7, 1);
+  --p08: rgba(85, 38, 7, 1);
+
+  /* gradiente */
+  --linear_p00-p05: linear-gradient(92deg, var(--p00) 0%, var(--p05) 100%);
+  --linear_p07-p08: linear-gradient(92deg, var(--p07) 0%, var(--p08) 100%);
+
+  /* sombra */
+  --box-shadow: 0 6px 12px -4px rgba(0, 0, 0, 0.25);
+
+  /* espaçamentos */
+  --space-40: 40px;
+  --space-32: 32px;
+  --space-24: 24px;
+  --space-20: 20px;
+  --space-16: 16px;
+
+  /* tipografia */
+  --font-1l: 600 6rem/1.2 "Poppins";
+  --font-1m: 500 4.8rem/1.25 "Poppins";
+  --font-1s: 500 3.2rem/1.33 "Poppins"; 
+  --font-2l: 400 3.2rem/1.25 "Inter";
+  --font-2m: 400 2.4rem/1.33 "Inter";
+  --font-2s: 400 1.6rem/1.5 "Inter";
+  --font-3l: 400 3.2rem/1.25 "Poppins";
+  --font-3m: 400 2.4rem/1.33 "Poppins";
+  --font-3s: 400 1.6rem/1.5 "Poppins";
+}
+
+/* tipografia */
+html {
+  font-size: 62.5%;
+}
+.display-large {
+  font: var(--font-1l);
+}
+.display-medium {
+  font: var(--font-1m);
+}
+.display-small {
+  font: var(--font-1s);
+}
+.text-large {
+  font: var(--font-2l);
+}
+.text-medium {
+  font: var(--font-2m);
+}
+.text-small {
+  font: var(--font-2s);
+}
+.label-large {
+  font: var(--font-3l);
+}
+.label-medium {
+  font: var(--font-3m);
+}
+.label-small {
+  font: var(--font-3s);
+}
+
+/*cores */
+.bg-12{
+ background-color: var(--c12);
+}
+.cinza-01{
+  color: var(--c01);
+}
+.cinza-02{
+  color: var(--c02);
+}
+.cinza-03{
+  color: var(--c03);
+}
+.cinza-03{
+  color: var(--c03);
+}
+.cinza-04{
+  color: var(--c04);
+}
+.cinza-05{
+  color: var(--c05);
+}
+.cinza-06{
+  color: var(--c06);
+}
+.cinza-07{
+  color: var(--c07);
+}
+.cinza-08{
+  color: var(--c08);
+}
+.cinza-09{
+  color: var(--c09);
+}
+.cinza-10{
+  color: var(--c010);
+}
+.cinza-11{
+  color: var(--c11);
+}
+.cinza-12{
+  color: var(--c12);
+}
+.primaria-00{
+  color: var(--p00);
+}
+.primaria-01{
+  color: var(--p01);
+}
+.primaria-02{
+  color: var(--p02);
+}
+.primaria-03{
+  color: var(--p03);
+}
+.primaria-04{
+  color: var(--p04);
+}
+.primaria-05{
+  color: var(--p05);
+}
+.primaria-06{
+  color: var(--p06);
+}
+.primaria-07{
+  color: var(--p07);
+}
+.primaria-08{
+  color: var(--p08);
+}
+
+/* espaçamento */
+.mb-xxl{
+  margin-bottom: var(--space-40);
+}
+.mb-xl{
+  margin-bottom: var(--space-32);
+}
+.mb-l{
+  margin-bottom: var(--space-24);
+}
+.mb-m{
+  margin-bottom: var(--space-20);
+}
+.mb-s{
+  margin-bottom: var(--space-16);
+}
+
+
+

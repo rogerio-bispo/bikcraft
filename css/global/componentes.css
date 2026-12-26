@@ -1,0 +1,65 @@
+/* botões */
+.btn-primario {
+  display: inline-flex;
+  padding: 12px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  border-radius: 4px;
+  background: var(--linear_p00-p05);
+}
+.btn-primario:hover {
+  background: var(--p00);
+}
+
+@media (max-width: 550px){
+  .btn-primario{
+    font: var(--font-3s);
+    gap: 16px;
+  }
+  .btn-img {
+      max-height: 16px;
+    }
+}
+
+/* links */
+.link{
+  display: inline-block;
+  position: relative;
+}
+.link::after{
+  content: "";
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: var(--c01);
+  position: absolute;
+  transition: 0.3s;
+}
+.link:hover{
+  color: var(--c01);
+}
+.link:hover::after{
+  width: 100%;
+}
+
+@media (max-width:800px){
+  .link{
+    font: var(--font-3s);
+    background-color:var(--c11);
+    padding: 6px 12px;
+    border-radius: 4px;
+  }
+  .link:hover{
+    background-color: var(--c10);
+  }
+  .link::after{
+    display: none;
+  }
+}
+@media (max-width:550px){
+  .link {
+    font:var(--font-2s);
+    padding: 4px 4px;
+  }
+}
