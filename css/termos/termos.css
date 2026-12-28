@@ -1,0 +1,58 @@
+.termos {
+  padding: 120px 40px;
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+}
+.termos-lista {
+  display: grid;
+  gap: 80px;
+}
+.termo {
+  h2 {
+    margin-bottom: 32px;
+  }
+  p {
+    width: 45ch;
+  }
+  p + p {
+    margin-top: 24px;
+  }
+}
+
+.deco {
+  display: grid;
+  justify-content: end;
+  align-content: space-between;
+  .img-v2 {
+    rotate: 90deg;
+  }
+}
+
+@media (max-width: 1000px) {
+  .deco {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  .termos{
+    grid-template-columns: 1fr;
+    padding: 48px 20px;
+  }
+  .termo {
+    h2 {
+      font: var(--font-1m);
+      margin-bottom: 16px;
+    }
+    p {
+      font: var(--font-2s);
+      width: auto;
+    }
+    p + p {
+    margin-top: 12px;
+  }
+  }
+  .termos-lista {
+  display: grid;
+  gap: 40px;
+}
+}

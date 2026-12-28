@@ -4,8 +4,12 @@
 @import "../css/global/componentes.css";
 @import "../css/global/header.css";
 @import "../css/global/footer.css";
+@import "../css/global/titulo.css";
 @import "../css/global/layout.css";
 
+
+/* termos */
+@import "../css/termos/termos.css";
 
 /* home */
 @import "../css/home/hero.css";

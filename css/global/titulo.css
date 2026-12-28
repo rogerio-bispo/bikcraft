@@ -1,0 +1,16 @@
+.titulo-bg{
+  padding: 60px 0px;
+}
+.titulo{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+@media (max-width:800px){
+  .titulo{
+    img{
+      display: none;
+    }
+  }
+}
