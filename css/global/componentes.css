@@ -97,3 +97,11 @@
     padding: 4px 4px;
   }
 }
+
+.link-secundario{
+  font: var(--font-2m);
+  color: var(--c02);
+}
+.link-secundario:hover{
+  color: var(--c01);
+}
