@@ -29,7 +29,7 @@
   --linear_p07-p08: linear-gradient(92deg, var(--p07) 0%, var(--p08) 100%);
 
   /* sombra */
-  --box-shadow: 0 6px 12px -4px rgba(0, 0, 0, 0.25);
+  --box-shadow: 4px 8px 12px -2px rgba(0, 0, 0, 0.25);
 
   /* espaçamentos */
   --space-40: 40px;
@@ -39,15 +39,15 @@
   --space-16: 16px;
 
   /* tipografia */
-  --font-1l: 600 6rem/1.2 "Poppins";
-  --font-1m: 500 4.8rem/1.25 "Poppins";
-  --font-1s: 500 3.2rem/1.33 "Poppins"; 
+  --font-1xl: 600 6rem/1.2 "Poppins";
+  --font-1xm: 500 4.8rem/1.25 "Poppins";
+  --font-1xs: 500 3.2rem/1.33 "Poppins"; 
+  --font-1l: 400 3.2rem/1.25 "Poppins";
+  --font-1m: 400 2.4rem/1.33 "Poppins";
+  --font-1s: 400 1.6rem/1.5 "Poppins";
   --font-2l: 400 3.2rem/1.25 "Inter";
   --font-2m: 400 2.4rem/1.33 "Inter";
   --font-2s: 400 1.6rem/1.5 "Inter";
-  --font-3l: 400 3.2rem/1.25 "Poppins";
-  --font-3m: 400 2.4rem/1.33 "Poppins";
-  --font-3s: 400 1.6rem/1.5 "Poppins";
 }
 
 /* tipografia */
@@ -55,13 +55,13 @@ html {
   font-size: 62.5%;
 }
 .display-large {
-  font: var(--font-1l);
+  font: var(--font-1xl);
 }
 .display-medium {
-  font: var(--font-1m);
+  font: var(--font-1xm);
 }
 .display-small {
-  font: var(--font-1s);
+  font: var(--font-1xs);
 }
 .text-large {
   font: var(--font-2l);
@@ -73,17 +73,17 @@ html {
   font: var(--font-2s);
 }
 .label-large {
-  font: var(--font-3l);
+  font: var(--font-1l);
 }
 .label-medium {
-  font: var(--font-3m);
+  font: var(--font-1m);
 }
 .label-small {
-  font: var(--font-3s);
+  font: var(--font-1s);
 }
 
 /*cores */
-.bg-12{
+.bg-c12{
  background-color: var(--c12);
 }
 .cinza-01{

@@ -1,0 +1,135 @@
+.tecnologia-bg {
+ box-shadow: inset 0px -80px 0px 0px var(--c01), inset 0px 80px 0px 0px var(--c01);
+}
+.tecnologia {
+  grid-template-columns: repeat(12, 1fr);
+  .btn-secundario {
+    margin-bottom: 120px;
+  }
+}
+.tecnologia-conteudo {
+  grid-column: 1/6;
+  align-content: center;
+  margin: calc(120px + 80px) 0px;
+  .text-medium {
+    max-width: 35ch;
+  }
+}
+.tecnologia-img {
+  grid-column: 7/13;
+  box-shadow: var(--box-shadow);
+}
+.tecnologia-img img {
+  height: 100%;
+  object-position: left;
+}
+
+.vantagens {
+  display: flex;
+  gap: 59px;
+  .vantagem-eletrica {
+    h3 {
+      margin: 8px 0px;
+      width: max-content;
+    }
+    img{
+      width: 24px;
+    }
+  }
+}
+.vantagem-rastreador {
+  h3 {
+    margin: 8px 0px;
+    width: max-content;
+  }
+  img{
+      width: 24px;
+    }
+}
+
+/* responsivo */
+
+@media (max-width: 1200px) {
+  .tecnologia-conteudo {
+    margin-bottom: calc(80px + 80px) 0px;
+    .display-large {
+      font: var(--font-1xm);
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .tecnologia-bg {
+ box-shadow: inset 0px -80px 0px 0px var(--c01);
+}
+.tecnologia {
+  .btn-secundario {
+    margin-bottom: 60px;
+  }
+}
+  .tecnologia {
+    grid-template-columns: 1fr;
+  }
+  .tecnologia-conteudo {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    .display-large {
+      margin-bottom: var(--space-24);
+      width: 70%;
+    }
+    .text-medium {
+      max-width: 40ch;
+      margin-bottom: var(--space-16);
+    }
+  }
+  .tecnologia-img {
+    grid-column: 1/-1;
+    img {
+      width: 100%;
+      height: 400px;
+    }
+  }
+}
+
+@media (max-width: 550px) {
+  .tecnologia-bg {
+ box-shadow: none;
+}
+  .tecnologia-conteudo {
+    margin-bottom: 40px;
+    .display-large {
+      font: var(--font-1xs);
+    }
+    .text-medium {
+      width: 28ch;
+      font: var(--font-2s);
+    }
+  }
+  .tecnologia-img {
+    img {
+      display: none;
+    }
+  }
+  .vantagens{
+    flex-direction: column;
+    gap: 32px;
+    p{
+      width: 28ch;
+    }
+    .vantagem-eletrica div{
+      display: flex;
+      gap: 12px;
+      height: 24px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .vantagem-rastreador div{
+      display: flex;
+      gap: 12px;
+      height: 24px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    }
+  }
+
