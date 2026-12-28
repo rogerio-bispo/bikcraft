@@ -86,6 +86,9 @@ html {
 .bg-c12{
  background-color: var(--c12);
 }
+.bg-c11{
+  background-color: var(--c11);
+}
 .cinza-01{
   color: var(--c01);
 }
@@ -117,7 +120,7 @@ html {
   color: var(--c09);
 }
 .cinza-10{
-  color: var(--c010);
+  color: var(--c10);
 }
 .cinza-11{
   color: var(--c11);

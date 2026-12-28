@@ -5,9 +5,17 @@
 @import "../css/global/header.css";
 @import "../css/global/layout.css";
 
+
 /* home */
 @import "../css/home/hero.css";
-@import "../css/home/bicicletas-home.css";
 @import "../css/home/tecnologia.css";
 @import "../css/home/parceiros.css";
 @import "../css/home/depoimento.css";
+
+
+/* bicicletas */
+@import "../css/bicicletas/bicicletas-home.css";
+
+
+/* seguros */
+@import "/css/seguros/seguros-home.css"

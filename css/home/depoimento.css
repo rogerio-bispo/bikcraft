@@ -10,8 +10,9 @@
 }
 .depoimento-conteudo {
   background: var(--linear_p00-p05);
-  padding: 120px;
-  align-content: end;
+  display: grid;
+  padding: 80px;
+  align-items: space-between;
   blockquote {
     width: 25ch;
     margin-bottom: 32px;
@@ -24,6 +25,19 @@
     content: "”";
     opacity: 25%;
   }
+  .conteudo{
+    align-content: end;
+  }
+  .deco{
+      display: grid;
+      justify-content: right;
+    }
+}
+
+@media (max-width: 1200px){
+  .depoimento-conteudo{
+    padding: 40px;
+  }
 }
 
 @media (max-width: 1000px){
@@ -33,6 +47,9 @@
       width: auto;
       margin-bottom: 24px;
     }
+  }
+.deco img{
+    display: none;
   }
 }
 
