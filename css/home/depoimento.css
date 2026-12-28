@@ -46,6 +46,9 @@
       font:var(--font-1m);
       margin-bottom: 24px;
     }
+    span{
+      font: var(--font-1s);
+    }
   }
   .depoimento-img {
     img {
