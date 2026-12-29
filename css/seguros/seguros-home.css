@@ -66,6 +66,12 @@ font:var(--font-1l);
   }
 }
 
+@media(max-width:8000px){
+  #seguros-id .seguros-bg{
+  padding: 0px 0px 60px 0px;
+}
+}
+
 @media(max-width:500px){
   .seguros-bg{
     padding: 40px 0px;

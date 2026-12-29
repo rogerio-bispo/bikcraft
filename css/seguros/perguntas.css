@@ -1,0 +1,92 @@
+.perguntas{
+  padding: 120px 40px;
+  display: grid;
+  gap: 60px;
+}
+.perguntas-card{
+  display: grid;
+  padding: 32px 32px 32px 60px;
+  border-radius: 4px;
+  gap: 16px;
+}
+.perguntas-card:nth-child(odd){
+  background-color: var(--c02);
+}
+.pergunta{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap:20px;
+  position: relative;
+  align-items: center;
+  cursor: pointer;
+}
+.pergunta::before{
+  content: "";
+  position: absolute;
+  left: -32px;
+  width: 16px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--linear_p00-p05);
+}
+.pergunta::after{
+  content: "";
+  width: 20px;
+  height: 10px;
+  background-image: url(../../img/icones/seta-abrir.svg);
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.pergunta:hover::after{
+  transform: rotate(180deg);
+  transition: 0.5s;
+}
+.resposta{
+  max-width: 50ch;
+}
+
+@media (max-width:1000px){
+  .resposta{
+    max-width: auto;
+  }
+}
+@media (max-width:800px){
+  .perguntas{
+    gap:40px;
+  }
+  .perguntas-card{
+    padding: 32px;
+  }
+  .pergunta{
+    font:var(--font-2m);
+  }
+  .pergunta::before{
+    display: none;
+  }
+  .pergunta::after{
+    width: 16px;
+    height: 8px;
+  }
+  .resposta{
+    font:var(--font-2s);
+  }
+}
+
+@media(max-width:650px){
+  .perguntas{
+    padding: 40px 20px;
+    gap: 20px;
+  }
+  .perguntas-card{
+    padding: 24px;
+  }
+  .pergunta{
+    font:var(--font-2s);
+    /* width: 25ch; */
+  }
+  .pergunta::after{
+    width: 12px;
+    height: 6px;
+  }
+}

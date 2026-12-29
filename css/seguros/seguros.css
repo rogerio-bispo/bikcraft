@@ -19,3 +19,73 @@
     }
   }
 }
+
+@media (max-width: 800px) {
+  .seguros-vantagens {
+    padding: 60px 0px;
+  }
+  .vantagens-lista {
+    gap: 32px;
+    ul {
+      padding: 32px;
+      gap: 32px;
+      li {
+        display: grid;
+        position: relative;
+        img,
+        h3 {
+          grid-area: 1/1;
+          align-content: center;
+        }
+        h3 {
+          left: 40px;
+          position: absolute;
+        }
+        img {
+          width: 32px;
+        }
+        p {
+          width: 100%;
+          max-width: 48ch;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .seguros-vantagens {
+    padding: 40px 0px;
+  }
+  .vantagens-lista {
+    gap: 24px;
+    ul {
+      display: block;
+      padding: 24px;
+      gap: 24px;
+      li {
+        display: grid;
+        position: relative;
+        img,
+        h3 {
+          grid-area: 1/1;
+          align-content: center;
+        }
+        h3 {
+          left: 32px;
+          position: absolute;
+          font: var(--font-2s);
+        }
+        img {
+          width: 24px;
+        }
+        p {
+          max-width: auto;
+        }
+      }
+      li+li{
+        margin-top: 32px;
+      }
+    }
+  }
+}
