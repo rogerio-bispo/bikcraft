@@ -83,6 +83,9 @@ html {
 }
 
 /*cores */
+.bg-c03{
+  background-color: var(--c03);
+}
 .bg-c12{
  background-color: var(--c12);
 }
