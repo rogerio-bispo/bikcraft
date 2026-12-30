@@ -5,6 +5,16 @@
     background-repeat: no-repeat;
     /* background-position: center; */
   }
+  .magic{
+background-image: url(../../img/bicicletas/magic-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .nebula{
+    background-image: url(../../img/bicicletas/nebula-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
   .banner-bg {
     background: linear-gradient(
       180deg,
