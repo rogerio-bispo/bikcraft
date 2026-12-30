@@ -1,4 +1,39 @@
 #nimbus-pg {
+  .banner {
+    background-image: url(../../img/bicicletas/nimbus-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: center; */
+  }
+  .banner-bg {
+    background: linear-gradient(
+      180deg,
+      rgba(20, 20, 20, 0) 0%,
+      var(--C12, #141414) 100%
+    );
+  }
+  .titulo-banner {
+    padding-top: 360px;
+  }
+  @media (max-width: 1200px) {
+    .titulo-banner {
+      padding-top: 240px;
+    }
+  }
+    @media (max-width: 1000px) {
+    .titulo-banner {
+      padding-top: 120px;
+    }
+  }
+  @media (max-width: 600px) {
+    .titulo-banner {
+      span {
+        font: var(--font-1m);
+      }
+      padding-top: 60px;
+    }
+  }
+
   .pagina_bicicletas {
     padding: 0px 0px 120px 0px;
   }
@@ -83,6 +118,7 @@
     }
     @media (max-width: 550px) {
       .bicicleta-item {
+        padding: 20px;
         .bicicleta-item-info {
           grid-row: 1;
         }
