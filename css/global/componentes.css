@@ -10,6 +10,8 @@
   background: var(--linear_p00-p05);
   font: var(--font-1m);
   color: var(--p08);
+  border: none;
+  cursor: pointer;
 }
 .btn-primario:hover {
   background: var(--p00);

@@ -1,0 +1,58 @@
+.form {
+  padding: 48px;
+  border-radius: 0px 4px 4px 0px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  label {
+    display: block;
+    margin-bottom: 4px;
+  }
+}
+button {
+  grid-column: 1/-1;
+  margin-top: 8px;
+}
+
+.form input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  color: var(--c10);
+  border-radius: 4px;
+  border: none;
+  box-shadow: 0 0 0 1px var(--c03);
+  box-sizing: border-box;
+  background-color: var(--c02);
+  font: var(--font-2m);
+}
+.form input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+textarea::placeholder {
+  color: var(--c10);
+  opacity: 0.25;
+}
+.form input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  outline: none;
+  background-color: var(--c01);
+  box-shadow: inset 0 0 0 2px var(--p02);
+}
+
+@media (max-width: 600px) {
+  .form {
+    grid-template-columns: 1fr;
+    padding: 32px;
+  }
+}
+
+#contato-pg .form {
+  .form-email {
+    grid-column: 1/-1;
+  }
+  .form-texto {
+    grid-column: 1/-1;
+  }
+}

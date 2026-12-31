@@ -6,6 +6,7 @@
 @import "../css/global/footer.css";
 @import "../css/global/titulo.css";
 @import "../css/global/layout.css";
+@import "../css/global/formulario.css";
 
 
 /* termos */
@@ -25,6 +26,10 @@
 
 
 /* seguros */
-@import "/css/seguros/seguros-home.css";
-@import "/css/seguros/seguros.css";
-@import "/css/seguros/perguntas.css";
+@import "../css/seguros/seguros-home.css";
+@import "../css/seguros/seguros.css";
+@import "../css/seguros/perguntas.css";
+
+
+/* contato */
+@import "../css/contato/contato.css";

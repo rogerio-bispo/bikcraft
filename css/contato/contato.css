@@ -1,0 +1,110 @@
+.contato-bg {
+  box-shadow: inset 0 -200px 0 0 var(--c02);
+  margin-bottom: 40px;
+}
+.contato-form {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  padding: 0px 40px;
+}
+.contato-info {
+  padding: 48px;
+  border-radius: 4px 0px 0px 4px;
+  h3 {
+    margin-bottom: 48px;
+  }
+  .lista-contato {
+    padding-left: 40px;
+  }
+  .lista-contato {
+    li + li {
+      margin-top: 32px;
+    }
+  }
+  .local {
+    position: relative;
+  }
+  .local span:first-child::before {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    left: -40px;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../img/icones/local.svg);
+    background-repeat: no-repeat;
+  }
+  .email {
+    position: relative;
+  }
+  .email span:first-child::before {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    left: -40px;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../img/icones/email.svg);
+    background-repeat: no-repeat;
+  }
+  .telefone {
+    position: relative;
+  }
+  .telefone span:first-child::before {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    left: -40px;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../img/icones/telefone.svg);
+    background-repeat: no-repeat;
+  }
+  .redes {
+    display: flex;
+    gap: 32px;
+    margin-top: 88px;
+    padding-left: 40px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .contato-form {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .contato-form {
+    padding: 0px 20px;
+  }
+  .contato-info {
+    padding: 32px;
+      h3 {
+    margin-bottom: 32px;
+    font:var(--font-1m);
+  }
+    p{
+      font:var(--font-2s);
+      word-break: break-all;
+      /* width: 15ch; */
+    }
+     .lista-contato {
+    padding-left: 0px;
+  }
+  .lista-contato {
+    li + li {
+      margin-top: 24px;
+    }
+  }
+    .local span:first-child::before,
+    .telefone span:first-child::before,
+    .email span:first-child::before{
+      display: none;
+    }
+     .redes {
+      padding-left: 0px;
+    margin-top: 48px;
+  }
+  }
+ 
+}

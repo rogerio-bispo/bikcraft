@@ -41,7 +41,7 @@
   /* tipografia */
   --font-1xl: 600 6rem/1.2 "Poppins";
   --font-1xm: 500 4.8rem/1.25 "Poppins";
-  --font-1xs: 500 3.2rem/1.33 "Poppins"; 
+  --font-1xs: 500 3.2rem/1.33 "Poppins";
   --font-1l: 400 3.2rem/1.25 "Poppins";
   --font-1m: 400 2.4rem/1.33 "Poppins";
   --font-1s: 400 1.6rem/1.5 "Poppins";
@@ -50,10 +50,7 @@
   --font-2s: 400 1.6rem/1.5 "Inter";
 }
 
-/* tipografia */
-html {
-  font-size: 62.5%;
-}
+/* tipografia semantica */
 .display-large {
   font: var(--font-1xl);
 }
@@ -82,99 +79,107 @@ html {
   font: var(--font-1s);
 }
 
-/*cores */
-.bg-c03{
+/*cores semanticas*/
+.bg-c01 {
+  background-color: var(--c01);
+}
+.bg-c02 {
+  background-color: var(--c02);
+}
+.bg-c03 {
   background-color: var(--c03);
 }
-.bg-c12{
- background-color: var(--c12);
+.bg-c12 {
+  background-color: var(--c12);
 }
-.bg-c11{
+.bg-c11 {
   background-color: var(--c11);
 }
-.cinza-01{
+.cinza-01 {
   color: var(--c01);
 }
-.cinza-02{
+.cinza-02 {
   color: var(--c02);
 }
-.cinza-03{
+.cinza-03 {
   color: var(--c03);
 }
-.cinza-03{
+.cinza-03 {
   color: var(--c03);
 }
-.cinza-04{
+.cinza-04 {
   color: var(--c04);
 }
-.cinza-05{
+.cinza-05 {
   color: var(--c05);
 }
-.cinza-06{
+.cinza-06 {
   color: var(--c06);
 }
-.cinza-07{
+.cinza-07 {
   color: var(--c07);
 }
-.cinza-08{
+.cinza-08 {
   color: var(--c08);
 }
-.cinza-09{
+.cinza-09 {
   color: var(--c09);
 }
-.cinza-10{
+.cinza-10 {
   color: var(--c10);
 }
-.cinza-11{
+.cinza-11 {
   color: var(--c11);
 }
-.cinza-12{
+.cinza-12 {
   color: var(--c12);
 }
-.primaria-00{
+.primaria-00 {
   color: var(--p00);
 }
-.primaria-01{
+.primaria-01 {
   color: var(--p01);
 }
-.primaria-02{
+.primaria-02 {
   color: var(--p02);
 }
-.primaria-03{
+.primaria-03 {
   color: var(--p03);
 }
-.primaria-04{
+.primaria-04 {
   color: var(--p04);
 }
-.primaria-05{
+.primaria-05 {
   color: var(--p05);
 }
-.primaria-06{
+.primaria-06 {
   color: var(--p06);
 }
-.primaria-07{
+.primaria-07 {
   color: var(--p07);
 }
-.primaria-08{
+.primaria-08 {
   color: var(--p08);
 }
 
-/* espaçamento */
-.mb-xxl{
+/* espaçamento semantico*/
+.mb-xxl {
   margin-bottom: var(--space-40);
 }
-.mb-xl{
+.mb-xl {
   margin-bottom: var(--space-32);
 }
-.mb-l{
+.mb-l {
   margin-bottom: var(--space-24);
 }
-.mb-m{
+.mb-m {
   margin-bottom: var(--space-20);
 }
-.mb-s{
+.mb-s {
   margin-bottom: var(--space-16);
 }
 
-
-
+/* sombra semantica */
+.shad{
+  box-shadow: var(--box-shadow);
+}
