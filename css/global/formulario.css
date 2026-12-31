@@ -1,20 +1,33 @@
-.form-container{
-border-radius: 0px 4px 4px 0px;
+.form-contato,
+.form-orcamento {
+  border-radius: 0px 4px 4px 0px;
+}
+.form-produto {
+  border-radius: 4px 0px 0px 4px;
+}
+
+form {
+  h2 {
+    margin-bottom: 16px;
+  }
+  .form-h2 {
+    margin-top: 60px;
+  }
 }
 
 .form {
   padding: 48px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 24px;
   label {
     display: block;
     margin-bottom: 4px;
   }
-}
-button {
-  grid-column: 1/-1;
-  margin-top: 8px;
+  button {
+    grid-column: 1/-1;
+    margin-top: 8px;
+  }
 }
 
 .form input[type="text"],
@@ -45,7 +58,7 @@ textarea:focus {
 }
 
 @media (max-width: 1000px) {
-  .form-container {
+  .form-contato {
     border-radius: 0px 0px 4px 4px;
   }
 }
@@ -55,21 +68,49 @@ textarea:focus {
     grid-template-columns: 1fr;
     padding: 32px;
   }
-  .form label{
+  .form label {
     font: var(--font-1s);
   }
   .form input[type="text"],
-input[type="email"],
-textarea {
-  font: var(--font-2s);
-}
+  input[type="email"],
+  textarea {
+    font: var(--font-2s);
+  }
 }
 
 #contato-pg .form {
-  .form-email {
+  .form-email,
+  .form-texto,
+  h2 {
     grid-column: 1/-1;
   }
-  .form-texto {
-    grid-column: 1/-1;
+}
+
+.form-produto {
+  padding: 48px;
+  label,
+  input {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+  .radio {
+    border-radius: 4px;
+    padding: 24px;
+    background-color: var(--c10);
+  }
+  .opcao {
+    display: none;
+    /* margin-top: 24px; */
+    /* padding: 24px; */
+    /* background-color: var(--c10); */
+    /* border-radius: 4px; */
+  }
+
+  #radio-bikcraft:checked ~ #produto-bikcraft,
+  #radio-seguro:checked ~ #produto-seguro,
+  #radio-nimbus:checked ~ #conteudo-nimbus,
+  #radio-nebula:checked ~ #conteudo-nebula,
+  #radio-magic:checked ~ #conteudo-magic {
+    display: grid;
   }
 }

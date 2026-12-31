@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quando iniciamos a Bikcraft queríamos apenas um produto que adoraríamos utilizar. Éramos apaixonados por pedalar e também fazer bicicletas.">
+
+  <title>Bikcraft - Bicicletas Elétricas</title>
+  <link rel="stylesheet" href="./css/import.css">
+  <link rel="shortcut icon" href="./Favicon.svg" type="image/x-icon">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+
+<body id="contato-pg" class="bg-c02">
+  <header class="header-bg bg-c12">
+    <div class="header">
+      <a href="./"><img src="./img/bikcraft.svg" alt="Bikcraft"></a>
+      <nav area-label="primária">
+        <ul class="header-menu">
+          <li><a class="link" href="./bicicletas.html">Bicicletas</a></li>
+          <li><a class="link" href="./seguros.html">Seguros</a></li>
+          <li><a class="link" href="./contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="titulo-bg bg-c11">
+      <div class="titulo grid">
+        <h1 class="display-large cinza-01">Solicite um orçamento<span class="primaria-00">.</span> </h1>
+        <img src="./img/icones/deco.svg" alt="">
+      </div>
+    </section>
+
+    <form class="orcamento" action="./orcamento.html">
+      <div class="contato-bg  bg-c11">
+        <div class="contato-form grid">
+
+          <div class="form-produto bg-c12 shad">
+            <h2 class="label-small cinza-01">Bikcraft ou Seguro?</h2>
+
+            <input type="radio" name="tipo" id="radio-bikcraft" value="bikcraft">
+            <label class="radio cinza-01" for="radio-bikcraft">Bikcraft</label>
+
+            <input type="radio" name="tipo" id="radio-seguro" value="seguro">
+            <label class="radio cinza-01" for="radio-seguro">Seguro</label>
+
+            <div class="opcao" id="produto-bikcraft">
+              <h2 class="label-small cinza-01">Escolha a sua Bikcraft</h2>
+
+              <div id="bicicleta-nimbus">
+                <input type="radio" name="bicicleta" id="radio-nimbus">
+                <label class="radio" for="radio-nimbus">Nimbus Stark</label>
+                <div class="opcao card-display" id="conteudo-nimbus">
+                  <img src="./img/bicicletas/nimbus-produto.jpg" alt="">
+                </div>
+              </div>
+              <div id="bicicleta-magic">
+                <input type="radio" name="bicicleta" id="radio-magic">
+                <label class="radio" for="radio-magic">Magic Might</label>
+                <div class="opcao card-display" id="conteudo-magic">
+                  <img src="./img/bicicletas/magic-produto.jpg" alt="">
+                </div>
+              </div>
+              <div id="bicicleta-nebula">
+                <input type="radio" name="bicicleta" id="radio-nebula">
+                <label class="radio" for="radio-nebula">Nebula Cosmic</label>
+                <div class="opcao card-display" id="conteudo-nebula">
+                  <img src="./img/bicicletas/nebula-produto.jpg" alt="">
+                </div>
+              </div>
+
+            </div>
+
+            <div class="opcao" id="produto-seguro">
+              <h3 class="label-small cinza-01">Escolha o seu Plano</h3>
+              <p class="label-small cinza-05">esse texto é um teste</p>
+            </div>
+
+          </div>
+
+          <div class="form-orcamento bg-c01 shad">
+            <div class="form">
+
+              <h2 class="label-small cinza-12">Dados pessoais</h2>
+              <div class="form-nome">
+                <label class="label-medium cinza-12" for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome">
+              </div>
+              <div class="form-telefone">
+                <label class="label-medium cinza-12" for="telefone">Telefone</label>
+                <input type="text" id="telefone" name="telefone" placeholder="(21) 9999-9999">
+              </div>
+              <div class="form-texto">
+                <label class="label-medium cinza-12" for="cpf">CPF</label>
+                <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00">
+              </div>
+              <div class="form-email">
+                <label class="label-medium cinza-12" for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="contato@email.com">
+              </div>
+
+              <h2 class="form-h2 label-small cinza-12">Dados de entrega</h2>
+              <div>
+                <label class="label-medium cinza-12" for="cep">CEP</label>
+                <input type="text" id="cep" name="cep">
+              </div>
+              <div>
+                <label class="label-medium cinza-12" for="numero">Número</label>
+                <input type="text" id="numero" name="numero">
+              </div>
+              <div>
+                <label class="label-medium cinza-12" for="rua">Logradouro</label>
+                <input type="text" id="rua" name="rua" placeholder="Nome da rua">
+              </div>
+              <div>
+                <label class="label-medium cinza-12" for="bairro">Bairro</label>
+                <input type="text" id="bairro" name="bairro">
+              </div>
+              <div>
+                <label class="label-medium cinza-12" for="cidade">Cidade</label>
+                <input type="text" id="cidade" name="cidade">
+              </div>
+              <div>
+                <label class="label-medium cinza-12" for="estado">Estado</label>
+                <input type="text" id="estado" name="estado">
+              </div>
+
+              <button class="btn-primario" href="./contato.html">Enviar mensagem<img class="btn-img" src="./img/icones/seta-btn.svg"></button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer-bg bg-c12">
+    <div class="footer grid">
+      <img class="logo" src="./img/bikcraft.svg" alt="Bikcraft">
+      <div class="contato">
+        <h3 class="label-large cinza-01">Contato</h3>
+        <p class="text-medium cinza-05">21 9999-9999 <br>
+          email@bikecraft.com</p>
+        <p class="text-medium cinza-05">
+          Rua Ali Perto, 42 — Botafogo <br>
+          Rio de Janeiro — RJ</p>
+        <ul class="redes">
+          <li><a href="/"><img src="/img/redes/social-instagram.svg" alt="Instagram"></a></li>
+          <li><a href="/"><img src="/img/redes/social-facebook.svg" alt="facebook"></a></li>
+          <li><a href="/"><img src="/img/redes/social-youtube.svg" alt="youtube"></a></li>
+        </ul>
+      </div>
+      <div class="info">
+        <h3 class="label-large cinza-01">Informações</h3>
+        <nav>
+          <ul class="menu-secundario">
+            <li><a class="link-secundario text-medium cinza-03" href="./bicicletas.html">Bicicletas</a></li>
+            <li><a class="link-secundario text-medium cinza-03" href="./seguros.html">Seguros</a></li>
+            <li><a class="link-secundario text-medium cinza-03" href="./contato.html">Contato</a></li>
+            <li><a class="link-secundario text-medium cinza-03" href="./termos.html">Termos e Condições</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-copy text-small cinza-05">Bikcraft© Alguns direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
