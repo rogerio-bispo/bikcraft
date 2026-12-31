@@ -17,3 +17,8 @@
     }
   }
 }
+@media (max-width:600px){
+  .titulo-bg{
+    padding: 24px 0px;
+  }
+}
