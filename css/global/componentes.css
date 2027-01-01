@@ -28,7 +28,7 @@
     padding: 8px 16px;
   }
   .btn-img {
-      max-height: 16px;
+      width: 16px;
     }
 }
 
