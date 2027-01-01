@@ -1,3 +1,11 @@
+/* form orcamento */
+.orcamento {
+  .contato-bg {
+    box-shadow: inset 0 -200px 0 0 var(--c02);
+    margin-bottom: 120px;
+  }
+}
+
 .form-contato,
 .form-orcamento {
   border-radius: 0px 4px 4px 0px;
@@ -9,9 +17,27 @@
 form {
   h2 {
     margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    grid-column: 1/-1;
   }
-  .form-h2 {
+  h2::before {
+    content: "";
+    display: block;
+    width: 6px;
+    height: 16px;
+    border-radius: 1px;
+    background: var(--linear_p00-p05);
+  }
+  .form-orcamento h2:nth-of-type(n + 2) {
     margin-top: 60px;
+  }
+  #produto-bikcraft,
+  #produto-seguro {
+    h2 {
+      margin-top: 40px;
+    }
   }
 }
 
@@ -86,31 +112,226 @@ textarea:focus {
   }
 }
 
+/* form produto */
+
 .form-produto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
   padding: 48px;
-  label,
-  input {
-    margin-top: 40px;
-    margin-bottom: 40px;
+  position: relative;
+  align-content: start;
+  img[src$=".jpg"] {
+    border-radius: 0px 0px 4px 4px;
+    height: 300px;
+    width: 100%;
+    /* box-sizing: border-box; */
+    /* border-top: solid 0px var(--p03);
+    border-right: solid 3px var(--p03);
+    border-bottom: solid 3px var(--p03);
+    border-left: solid 3px var(--p03); */
   }
+
   .radio {
+    font: var(--font-2m);
+    color: var(--c04);
     border-radius: 4px;
-    padding: 24px;
+    padding: 20px;
     background-color: var(--c10);
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
+  .radio:hover {
+    background-color: var(--c09);
+  }
+  .radio::before {
+    content: "";
+    display: block;
+    margin-right: 8px;
+    border-radius: 100%;
+    width: 16px;
+    height: 16px;
+    border: solid 2px var(--c04);
+  }
+  input:checked + label {
+    color: var(--c12);
+    background-color: var(--c01);
+    /* border-top: solid 3px var(--p03);
+    border-right: solid 3px var(--p03);
+    border-bottom: solid 3px var(--p03);
+    border-left: solid 3px var(--p03); */
+  }
+  input:checked + .radio:hover {
+    background-color: var(--c01);
+  }
+  input:checked + .radio::before {
+    border: solid 2px var(--c12);
+    box-shadow:
+      inset 0 0 0 4px var(--c01),
+      inset 0 0 0 8px var(--c12);
+  }
+  input {
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
   }
   .opcao {
     display: none;
-    /* margin-top: 24px; */
-    /* padding: 24px; */
-    /* background-color: var(--c10); */
-    /* border-radius: 4px; */
   }
 
   #radio-bikcraft:checked ~ #produto-bikcraft,
-  #radio-seguro:checked ~ #produto-seguro,
   #radio-nimbus:checked ~ #conteudo-nimbus,
   #radio-nebula:checked ~ #conteudo-nebula,
-  #radio-magic:checked ~ #conteudo-magic {
+  #radio-magic:checked ~ #conteudo-magic,
+  #radio-seguro:checked ~ #produto-seguro,
+  #radio-ouro:checked ~ #conteudo-ouro,
+  #radio-prata:checked ~ #conteudo-prata {
     display: grid;
   }
+}
+
+#produto-bikcraft,
+#produto-seguro {
+  gap: 24px;
+  grid-column: 1/-1;
+  input:checked + label {
+    border-radius: 4px 4px 0px 0px;
+    /* border-top: solid 3px var(--p03);
+    border-right: solid 3px var(--p03);
+    border-bottom: solid 0px var(--p03);
+    border-left: solid 3px var(--p03); */
+  }
+  .radio {
+    .span-label {
+      /* margin-left: auto; */
+      display: none;
+    }
+  }
+  input:checked + label {
+    .span-label {
+      display: inline-block;
+      color: var(--c09);
+      font: var(--font-2m);
+    }
+  }
+  .lista-bikcraft ul {
+    /* border-top: solid 0px var(--p03);
+    border-right: solid 3px var(--p03);
+    border-bottom: solid 0px var(--p03);
+    border-left: solid 3px var(--p03); */
+    display: grid;
+    gap: 12px;
+    padding: 4px 0px 20px 20px;
+    li {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      span {
+        img {
+          width: 20px;
+        }
+        .item-lista {
+          width: 12px;
+        }
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        padding: 6px 12px;
+        border-radius: 4px;
+        font: var(--font-2s);
+        background-color: var(--c03);
+        box-shadow: inset 0 0 0 1px var(--c04);
+      }
+    }
+  }
+  .lista-seguro ul {
+    /* border-top: solid 0px var(--p03);
+    border-right: solid 3px var(--p03);
+    border-bottom: solid 0px var(--p03);
+    border-left: solid 3px var(--p03); */
+    display: grid;
+    gap: 12px;
+    padding: 4px 0px 20px 20px;
+    li {
+      display: flex;
+      flex-direction: column;
+      width: max-content;
+      flex-wrap: wrap;
+      gap: 12px;
+      span {
+        .item-lista {
+          width: 12px;
+        }
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font: var(--font-2s);
+      }
+    }
+  }
+}
+#produto-seguro {
+  img[src$=".jpg"] {
+    height: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  form {
+  .form-orcamento h2:nth-of-type(n + 2) {
+    margin-top: 32px;
+  }
+  #produto-bikcraft,
+  #produto-seguro {
+    h2 {
+      margin-top: 24px;
+    }
+  }
+}
+  .form-produto {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    .radio {
+      font: var(--font-2s);
+      padding: 12px;
+    }
+    .radio::before {
+      width: 12px;
+      height: 12px;
+    }
+    input:checked + .radio::before {
+      box-shadow:
+        inset 0 0 0 3px var(--c01),
+        inset 0 0 0 8px var(--c12);
+    }
+  }
+  input:checked + label {
+    .span-label {
+      font: var(--font-2s) !important;
+    }
+  }
+  form {
+    h2 {
+      margin-bottom: 0px;
+    }
+    .form-h2 {
+      margin-top: 40px;
+    }
+  }
+  #produto-bikcraft,
+  #produto-seguro {
+    .lista-bikcraft,
+    .lista-seguro {
+      ul {
+        padding: 12px;
+      }
+    }
+  }
+  .orcamento{
+  .contato-bg {
+  margin-bottom: 40px;
+}
+}
 }

@@ -46,32 +46,68 @@
             <h2 class="label-small cinza-01">Bikcraft ou Seguro?</h2>
 
             <input type="radio" name="tipo" id="radio-bikcraft" value="bikcraft">
-            <label class="radio cinza-01" for="radio-bikcraft">Bikcraft</label>
+            <label class="radio" for="radio-bikcraft">Bikcraft</label>
 
             <input type="radio" name="tipo" id="radio-seguro" value="seguro">
-            <label class="radio cinza-01" for="radio-seguro">Seguro</label>
+            <label class="radio" for="radio-seguro">Seguro</label>
 
             <div class="opcao" id="produto-bikcraft">
-              <h2 class="label-small cinza-01">Escolha a sua Bikcraft</h2>
+              <h2 class="form-h2 label-small cinza-01">Escolha a sua Bikcraft</h2>
 
               <div id="bicicleta-nimbus">
                 <input type="radio" name="bicicleta" id="radio-nimbus">
-                <label class="radio" for="radio-nimbus">Nimbus Stark</label>
+                <label class="radio" for="radio-nimbus">Nimbus Stark<span class="span-label">R$ 4.999</span></label>
                 <div class="opcao card-display" id="conteudo-nimbus">
+                  <div class="lista-bikcraft  bg-c01">
+                    <ul>
+                      <li>
+                        <span><img src="./img/icones/eletrica v2.svg" alt="">Motor elétrico</span>
+                        <span><img src="./img/icones/velocidade v2.svg" alt="">40 km/h</span>
+                      </li>
+                      <li>
+                        <span><img src="./img/icones/carbono v2.svg" alt="">Fibra de carbono</span>
+                        <span><img src="./img/icones/rastreador v2.svg" alt="">Rastreador</span>
+                      </li>
+                    </ul>
+                  </div>
                   <img src="./img/bicicletas/nimbus-produto.jpg" alt="">
                 </div>
               </div>
               <div id="bicicleta-magic">
                 <input type="radio" name="bicicleta" id="radio-magic">
-                <label class="radio" for="radio-magic">Magic Might</label>
+                <label class="radio" for="radio-magic">Magic Might<span class="span-label">R$ 3.999</span></label>
                 <div class="opcao card-display" id="conteudo-magic">
+                  <div class="lista-bikcraft bg-c01">
+                    <ul>
+                      <li>
+                        <span><img src="./img/icones/eletrica v2.svg" alt="">Motor elétrico</span>
+                        <span><img src="./img/icones/velocidade v2.svg" alt="">30 km/h</span>
+                      </li>
+                      <li>
+                        <span><img src="./img/icones/carbono v2.svg" alt="">Fibra de carbono</span>
+                        <span><img src="./img/icones/rastreador v2.svg" alt="">Rastreador</span>
+                      </li>
+                    </ul>
+                  </div>
                   <img src="./img/bicicletas/magic-produto.jpg" alt="">
                 </div>
               </div>
               <div id="bicicleta-nebula">
                 <input type="radio" name="bicicleta" id="radio-nebula">
-                <label class="radio" for="radio-nebula">Nebula Cosmic</label>
+                <label class="radio" for="radio-nebula">Nebula Cosmic<span class="span-label">R$ 2.999</span></label>
                 <div class="opcao card-display" id="conteudo-nebula">
+                  <div class="lista-bikcraft bg-c01">
+                    <ul>
+                      <li>
+                        <span><img src="./img/icones/eletrica v2.svg" alt="">Motor elétrico</span>
+                        <span><img src="./img/icones/velocidade v2.svg" alt="">20 km/h</span>
+                      </li>
+                      <li>
+                        <span><img src="./img/icones/carbono v2.svg" alt="">Fibra de carbono</span>
+                        <span><img src="./img/icones/rastreador v2.svg" alt="">Rastreador</span>
+                      </li>
+                    </ul>
+                  </div>
                   <img src="./img/bicicletas/nebula-produto.jpg" alt="">
                 </div>
               </div>
@@ -79,8 +115,51 @@
             </div>
 
             <div class="opcao" id="produto-seguro">
-              <h3 class="label-small cinza-01">Escolha o seu Plano</h3>
-              <p class="label-small cinza-05">esse texto é um teste</p>
+              <h2 class="form-h2 label-small cinza-01">Escolha o seu Plano</h2>
+
+              <div id="plano-ouro">
+                <input type="radio" name="seguro" id="radio-ouro">
+                <label class="radio" for="radio-ouro">Ouro<span class="span-label">R$ 299 <span class="text-small">mês</span></span></label>
+                <div class="opcao card-display" id="conteudo-ouro">
+                   <div class="lista-seguro bg-c01">
+                    <ul>
+                      <li>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Suporte 24h</span>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Assistência especial</span>
+                      </li>
+                      <li>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Cinco trocas por ano</span>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Cobertura nacional</span>
+                      </li>
+                      <li>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Desconto em parceiros</span>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Acesso ao Clube Bikcraft</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <img src="./img/fotos/img-seguro.jpg" alt="">
+                </div>
+              </div>
+              <div id="plano-prata">
+                <input type="radio" name="seguro" id="radio-prata">
+                <label class="radio" for="radio-prata">Prata<span class="span-label">R$ 199 <span class="text-small">mês</span></span></label>
+                <div class="opcao card-display" id="conteudo-prata">
+                   <div class="lista-seguro bg-c01">
+                    <ul>
+                      <li>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Duas trocas por ano</span>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Assistência técnica</span>
+                      </li>
+                      <li>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Suporte 08h às 18h</span>
+                        <span><img class="item-lista" src="./img/icones/item-lista-v2.svg" alt="">Cobertura estadual</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <img src="./img/fotos/img-depoimento.jpg" alt="">
+                </div>
+              </div>
+
             </div>
 
           </div>
